@@ -1,0 +1,242 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.aayush.simpleai"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:4:5-67
+11-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:5:5-77
+12-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+13-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:6:5-87
+13-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:6:22-84
+14    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+14-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:7:5-77
+14-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:7:22-74
+15    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+16    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+17    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+18
+19    <permission
+19-->[androidx.core:core:1.18.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/55050c140cb3d931414c77d92cd02dc4/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+20        android:name="com.aayush.simpleai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.18.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/55050c140cb3d931414c77d92cd02dc4/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.18.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/55050c140cb3d931414c77d92cd02dc4/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.aayush.simpleai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.18.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/55050c140cb3d931414c77d92cd02dc4/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.18.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/55050c140cb3d931414c77d92cd02dc4/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:9:5-37:19
+26        android:name="com.aayush.simpleai.MainApplication"
+26-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:10:9-40
+27        android:allowBackup="true"
+27-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:11:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.18.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/55050c140cb3d931414c77d92cd02dc4/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+30-->INJECTED
+31        android:icon="@mipmap/ic_launcher"
+31-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:12:9-43
+32        android:label="@string/app_name"
+32-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:13:9-41
+33        android:roundIcon="@mipmap/ic_launcher_round"
+33-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:14:9-54
+34        android:supportsRtl="true"
+34-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:15:9-35
+35        android:testOnly="true"
+36        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+36-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:16:9-72
+37        <uses-native-library
+37-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:9-85
+38            android:name="libOpenCL.so"
+38-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:30-57
+39            android:required="false" />
+39-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:58-82
+40        <uses-native-library
+40-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:9-85
+41            android:name="libOpenCL-pixel.so"
+41-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:30-57
+42            android:required="false" />
+42-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:58-82
+43        <uses-native-library
+43-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:9-85
+44            android:name="libOpenCL-car.so"
+44-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:30-57
+45            android:required="false" />
+45-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:58-82
+46        <uses-native-library
+46-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:9-85
+47            android:name="libGLES_mali.so"
+47-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:30-57
+48            android:required="false" />
+48-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:58-82
+49
+50        <activity
+50-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:23:9-31:20
+51            android:name="com.aayush.simpleai.MainActivity"
+51-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:25:13-41
+52            android:exported="true" >
+52-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:24:13-36
+53            <intent-filter>
+53-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:26:13-30:29
+54                <action android:name="android.intent.action.MAIN" />
+54-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:27:17-69
+54-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:27:25-66
+55
+56                <category android:name="android.intent.category.LAUNCHER" />
+56-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:29:17-77
+56-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:29:27-74
+57            </intent-filter>
+58        </activity>
+59
+60        <service
+60-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:33:9-36:56
+61            android:name="com.aayush.simpleai.service.DownloadForegroundService"
+61-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:34:13-81
+62            android:exported="false"
+62-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:35:13-37
+63            android:foregroundServiceType="dataSync" />
+63-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:36:13-53
+64
+65        <uses-native-library
+65-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:9-85
+66            android:name="libvndksupport.so"
+66-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:30-57
+67            android:required="false" />
+67-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:58-82
+68        <uses-native-library
+68-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:9-85
+69            android:name="libOpenCL.so"
+69-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:30-57
+70            android:required="false" />
+70-->/home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/AndroidManifest.xml:18:58-82
+71
+72        <provider
+72-->[org.jetbrains.compose.components:components-resources-android:1.11.1] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/fe43d33c578c068b77863888f433df61/transformed/library-release/AndroidManifest.xml:8:9-13:20
+73            android:name="org.jetbrains.compose.resources.AndroidContextProvider"
+73-->[org.jetbrains.compose.components:components-resources-android:1.11.1] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/fe43d33c578c068b77863888f433df61/transformed/library-release/AndroidManifest.xml:9:13-82
+74            android:authorities="com.aayush.simpleai.resources.AndroidContextProvider"
+74-->[org.jetbrains.compose.components:components-resources-android:1.11.1] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/fe43d33c578c068b77863888f433df61/transformed/library-release/AndroidManifest.xml:10:13-84
+75            android:enabled="true"
+75-->[org.jetbrains.compose.components:components-resources-android:1.11.1] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/fe43d33c578c068b77863888f433df61/transformed/library-release/AndroidManifest.xml:11:13-35
+76            android:exported="false" >
+76-->[org.jetbrains.compose.components:components-resources-android:1.11.1] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/fe43d33c578c068b77863888f433df61/transformed/library-release/AndroidManifest.xml:12:13-37
+77        </provider>
+78
+79        <activity
+79-->[androidx.compose.ui:ui-tooling-android:1.11.2] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/5059bdaa0af36f96949023b078d87c3e/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+80            android:name="androidx.compose.ui.tooling.PreviewActivity"
+80-->[androidx.compose.ui:ui-tooling-android:1.11.2] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/5059bdaa0af36f96949023b078d87c3e/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+81            android:exported="true" />
+81-->[androidx.compose.ui:ui-tooling-android:1.11.2] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/5059bdaa0af36f96949023b078d87c3e/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+82
+83        <uses-library
+83-->[androidx.window:window:1.5.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/35bdf96175c84e9c7f7dd12c771b85ad/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+84            android:name="androidx.window.extensions"
+84-->[androidx.window:window:1.5.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/35bdf96175c84e9c7f7dd12c771b85ad/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+85            android:required="false" />
+85-->[androidx.window:window:1.5.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/35bdf96175c84e9c7f7dd12c771b85ad/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+86        <uses-library
+86-->[androidx.window:window:1.5.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/35bdf96175c84e9c7f7dd12c771b85ad/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+87            android:name="androidx.window.sidecar"
+87-->[androidx.window:window:1.5.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/35bdf96175c84e9c7f7dd12c771b85ad/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+88            android:required="false" />
+88-->[androidx.window:window:1.5.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/35bdf96175c84e9c7f7dd12c771b85ad/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+89
+90        <provider
+90-->[androidx.emoji2:emoji2:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/2b6c193f8a51a7857d5cd514ef319c5a/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+91            android:name="androidx.startup.InitializationProvider"
+91-->[androidx.emoji2:emoji2:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/2b6c193f8a51a7857d5cd514ef319c5a/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+92            android:authorities="com.aayush.simpleai.androidx-startup"
+92-->[androidx.emoji2:emoji2:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/2b6c193f8a51a7857d5cd514ef319c5a/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+93            android:exported="false" >
+93-->[androidx.emoji2:emoji2:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/2b6c193f8a51a7857d5cd514ef319c5a/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+94            <meta-data
+94-->[androidx.emoji2:emoji2:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/2b6c193f8a51a7857d5cd514ef319c5a/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+95-->[androidx.emoji2:emoji2:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/2b6c193f8a51a7857d5cd514ef319c5a/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+96                android:value="androidx.startup" />
+96-->[androidx.emoji2:emoji2:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/2b6c193f8a51a7857d5cd514ef319c5a/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+97            <meta-data
+97-->[androidx.lifecycle:lifecycle-process:2.11.0-beta01] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/ed3e07ad99dd9792914ca156dd8d93ec/transformed/lifecycle-process-2.11.0-beta01/AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+98-->[androidx.lifecycle:lifecycle-process:2.11.0-beta01] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/ed3e07ad99dd9792914ca156dd8d93ec/transformed/lifecycle-process-2.11.0-beta01/AndroidManifest.xml:30:17-78
+99                android:value="androidx.startup" />
+99-->[androidx.lifecycle:lifecycle-process:2.11.0-beta01] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/ed3e07ad99dd9792914ca156dd8d93ec/transformed/lifecycle-process-2.11.0-beta01/AndroidManifest.xml:31:17-49
+100            <meta-data
+100-->[com.squareup.okhttp3:okhttp-android:5.3.2] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/0915ba6bfa015e1a6264e9d74c5e7d23/transformed/okhttp-release/AndroidManifest.xml:16:13-18:52
+101                android:name="okhttp3.internal.platform.PlatformInitializer"
+101-->[com.squareup.okhttp3:okhttp-android:5.3.2] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/0915ba6bfa015e1a6264e9d74c5e7d23/transformed/okhttp-release/AndroidManifest.xml:17:17-77
+102                android:value="androidx.startup" />
+102-->[com.squareup.okhttp3:okhttp-android:5.3.2] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/0915ba6bfa015e1a6264e9d74c5e7d23/transformed/okhttp-release/AndroidManifest.xml:18:17-49
+103            <meta-data
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+105                android:value="androidx.startup" />
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+106        </provider>
+107
+108        <service
+108-->[androidx.room:room-runtime-android:2.8.4] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/372fcf591a4a38ae293cab88c3feae6c/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+109            android:name="androidx.room.MultiInstanceInvalidationService"
+109-->[androidx.room:room-runtime-android:2.8.4] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/372fcf591a4a38ae293cab88c3feae6c/transformed/room-runtime/AndroidManifest.xml:25:13-74
+110            android:directBootAware="true"
+110-->[androidx.room:room-runtime-android:2.8.4] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/372fcf591a4a38ae293cab88c3feae6c/transformed/room-runtime/AndroidManifest.xml:26:13-43
+111            android:exported="false" />
+111-->[androidx.room:room-runtime-android:2.8.4] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/372fcf591a4a38ae293cab88c3feae6c/transformed/room-runtime/AndroidManifest.xml:27:13-37
+112
+113        <receiver
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+114            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+115            android:directBootAware="false"
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+116            android:enabled="true"
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+117            android:exported="true"
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+118            android:permission="android.permission.DUMP" >
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+120                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+123                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+126                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+129                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/aayush-tyagi/.gradle/caches/9.4.1/transforms/7abe289f8f1014dcdcd5c52023e41210/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+130            </intent-filter>
+131        </receiver>
+132    </application>
+133
+134</manifest>

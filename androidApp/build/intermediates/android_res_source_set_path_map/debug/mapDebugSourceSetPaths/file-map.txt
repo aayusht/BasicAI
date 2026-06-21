@@ -1,0 +1,8 @@
+com.aayush.simpleai.androidApp-pngs-0 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/build/generated/res/pngs/debug
+com.aayush.simpleai.androidApp-updated_navigation_xml-1 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/build/generated/updated_navigation_xml/debug
+com.aayush.simpleai.androidApp-packageDebugResources-2 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.aayush.simpleai.androidApp-packageDebugResources-3 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.aayush.simpleai.androidApp-debug-4 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/build/intermediates/merged_res/debug/mergeDebugResources
+com.aayush.simpleai.androidApp-debug-5 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/debug/res
+com.aayush.simpleai.androidApp-main-6 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/androidApp/src/main/res
+gradleHome-0 /home/aayush-tyagi/.gradle

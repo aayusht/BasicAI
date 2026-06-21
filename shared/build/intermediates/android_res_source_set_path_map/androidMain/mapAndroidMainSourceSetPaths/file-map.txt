@@ -1,0 +1,5 @@
+com.aayush.simpleai.shared-androidMain-0 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/shared/build/generated/updated_navigation_xml/androidMain/res
+com.aayush.simpleai.shared-packageAndroidMainResources-1 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/shared/build/intermediates/incremental/androidMain/packageAndroidMainResources/merged.dir
+com.aayush.simpleai.shared-packageAndroidMainResources-2 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/shared/build/intermediates/incremental/androidMain/packageAndroidMainResources/stripped.dir
+com.aayush.simpleai.shared-packageAndroidMainResources-3 /home/aayush-tyagi/AndroidStudioProjects/BasicAI/shared/build/intermediates/packaged_res/androidMain/packageAndroidMainResources/res
+gradleHome-0 /home/aayush-tyagi/.gradle
